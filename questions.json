@@ -1,0 +1,1237 @@
+[
+  {
+    "id": 1,
+    "section": "Driver License",
+    "question": "What is the minimum age to apply for an Instruction Permit in Missouri?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "Missouri's Instruction Permit is available at age 15 as the first step in the Graduated Driver License (GDL) program."
+  },
+  {
+    "id": 2,
+    "section": "Driver License",
+    "question": "How long is a Missouri Instruction Permit valid?",
+    "options": [
+      "6 months",
+      "0–12 months",
+      "2 years",
+      "Until the holder turns 16"
+    ],
+    "answer": 1,
+    "explanation": "An Instruction Permit is valid for 0–12 months based on documentation verification status."
+  },
+  {
+    "id": 3,
+    "section": "Driver License",
+    "question": "What is the fee for a new Missouri Instruction Permit?",
+    "options": [
+      "$1.00",
+      "$10.00",
+      "$12.50",
+      "$14.00"
+    ],
+    "answer": 1,
+    "explanation": "The fee for a new or renewal Instruction Permit is $10.00."
+  },
+  {
+    "id": 4,
+    "section": "Driver License",
+    "question": "If you are under 16 with an Instruction Permit, who may accompany you in the front seat?",
+    "options": [
+      "Any licensed adult over 18",
+      "A parent, grandparent, legal guardian, qualified driving instructor, or a person at least 25 years old licensed for 3+ years with written permission",
+      "Any licensed driver over 21",
+      "A parent or legal guardian only"
+    ],
+    "answer": 1,
+    "explanation": "Under age 16, you must be accompanied by a parent, stepparent, grandparent, legal guardian, qualified driving instructor, or someone at least 25 who has been licensed for 3+ years and has written permission."
+  },
+  {
+    "id": 5,
+    "section": "Driver License",
+    "question": "At age 16 or older with an Instruction Permit, who must accompany you while driving?",
+    "options": [
+      "A parent or legal guardian only",
+      "A person at least 21 years old with a valid driver license",
+      "A qualified driving instructor only",
+      "No supervision is required"
+    ],
+    "answer": 1,
+    "explanation": "At 16 or older, you may drive when accompanied by a person who is at least 21 years old and has a valid driver license."
+  },
+  {
+    "id": 6,
+    "section": "Driver License",
+    "question": "How long must you hold an Instruction Permit before you can get an Intermediate License?",
+    "options": [
+      "90 days",
+      "120 days",
+      "182 days (6 months)",
+      "365 days"
+    ],
+    "answer": 2,
+    "explanation": "You must hold an Instruction Permit for at least 6 months (182 days) before advancing to an Intermediate License."
+  },
+  {
+    "id": 7,
+    "section": "Driver License",
+    "question": "How many hours of driving instruction are required to graduate from an Instruction Permit to an Intermediate License?",
+    "options": [
+      "20 hours total",
+      "40 hours total, including at least 10 hours at night",
+      "50 hours total, including at least 15 hours at night",
+      "30 hours with no nighttime requirement"
+    ],
+    "answer": 1,
+    "explanation": "You must complete 40 hours of driving instruction, including at least 10 hours of nighttime driving."
+  },
+  {
+    "id": 8,
+    "section": "Driver License",
+    "question": "During the first 6 months of holding an Intermediate License, how many non-family passengers under age 19 may you carry at one time?",
+    "options": [
+      "No limit",
+      "Up to 2",
+      "No more than 1",
+      "None"
+    ],
+    "answer": 2,
+    "explanation": "During the first 6 months, you may not carry more than one passenger under age 19 who is not an immediate family member."
+  },
+  {
+    "id": 9,
+    "section": "Driver License",
+    "question": "With an Intermediate License, between what hours may you NOT drive alone (except for work, school, or emergency)?",
+    "options": [
+      "10:00 p.m. to 4:00 a.m.",
+      "1:00 a.m. to 5:00 a.m.",
+      "Midnight to 6:00 a.m.",
+      "11:00 p.m. to 5:00 a.m."
+    ],
+    "answer": 1,
+    "explanation": "Intermediate license holders may not drive alone between 1:00 a.m. and 5:00 a.m., unless it is for a school activity, job, or emergency."
+  },
+  {
+    "id": 10,
+    "section": "Driver License",
+    "question": "After the first 6 months of holding an Intermediate License, how many non-family passengers under 19 may you carry?",
+    "options": [
+      "No limit",
+      "Up to 3",
+      "No more than 1",
+      "None"
+    ],
+    "answer": 1,
+    "explanation": "After the first 6 months, you may not carry more than three passengers under age 19 who are not members of your immediate family."
+  },
+  {
+    "id": 11,
+    "section": "Driver License",
+    "question": "Which of the following is a reason your Missouri driver license can be suspended or revoked?",
+    "options": [
+      "Receiving one minor traffic ticket",
+      "Refusing to let a police officer test you for alcohol or drugs",
+      "Driving 10 mph over the speed limit once",
+      "Having an expired vehicle registration"
+    ],
+    "answer": 1,
+    "explanation": "Refusing to submit to an alcohol or drug test by a police officer is one of several reasons a license can be suspended or revoked."
+  },
+  {
+    "id": 12,
+    "section": "Driver License",
+    "question": "What is the minimum age for a Full Driver License (Class F) in Missouri?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "The Full Driver License (Class F) requires the applicant to be at least 18 years old."
+  },
+  {
+    "id": 13,
+    "section": "Driver License",
+    "question": "What is the fee for a new Intermediate License in Missouri?",
+    "options": [
+      "$10.00",
+      "$12.50",
+      "$14.00",
+      "$16.50"
+    ],
+    "answer": 2,
+    "explanation": "A new Intermediate License costs $14.00."
+  },
+  {
+    "id": 14,
+    "section": "Driver Examination",
+    "question": "How many questions are on the Missouri Class F written driver exam?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "The Class F (operator) written test consists of 25 multiple-choice questions covering the laws and methods of driving."
+  },
+  {
+    "id": 15,
+    "section": "Driver Examination",
+    "question": "How many questions must you answer correctly to pass the Missouri written driver test?",
+    "options": [
+      "16 out of 25",
+      "18 out of 25",
+      "20 out of 25",
+      "22 out of 25"
+    ],
+    "answer": 2,
+    "explanation": "You must correctly answer 20 out of 25 questions (80%) to pass the written test."
+  },
+  {
+    "id": 16,
+    "section": "Driver Examination",
+    "question": "What is the standard minimum vision acuity required to pass the Missouri vision test?",
+    "options": [
+      "20/20 with both eyes",
+      "20/40 with either or both eyes",
+      "20/30 with the dominant eye",
+      "20/50 with corrective lenses"
+    ],
+    "answer": 1,
+    "explanation": "The standard minimum acuity is at least 20/40 with either or both eyes."
+  },
+  {
+    "id": 17,
+    "section": "Driver Examination",
+    "question": "How many parts does the Missouri driver examination consist of?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The driver examination has four parts: a written test, a vision test, a road sign test, and a driving skills test."
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "When passing in a construction zone on Missouri state roadways, what is the minimum fine for a first offense?",
+    "options": [
+      "$100",
+      "$250",
+      "$300",
+      "$500"
+    ],
+    "answer": 1,
+    "explanation": "Being caught speeding or passing in a construction or work zone results in a minimum $250 fine for the first offense, and at least $300 for a second or subsequent offense.",
+    "id": 18
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "You may NOT pass on the left when approaching within how many feet of a bridge, viaduct, or tunnel?",
+    "options": [
+      "50 feet",
+      "100 feet",
+      "200 feet",
+      "300 feet"
+    ],
+    "answer": 1,
+    "explanation": "Passing on the left is prohibited when the view is obstructed upon approaching within 100 feet of any bridge, viaduct, or tunnel.",
+    "id": 19
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "At an intersection with no stop sign or traffic signal (excluding roundabouts), who has the right-of-way?",
+    "options": [
+      "The vehicle going straight",
+      "The vehicle approaching from the left",
+      "The vehicle approaching from the right",
+      "The larger vehicle"
+    ],
+    "answer": 2,
+    "explanation": "At an uncontrolled intersection, drivers must yield to vehicles coming from the right.",
+    "id": 20
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "When you see or hear an emergency vehicle approaching with a siren and red or blue lights, what should you do?",
+    "options": [
+      "Speed up to clear the intersection quickly",
+      "Stop immediately wherever you are",
+      "Pull over to the right edge of the road and remain stopped until it passes",
+      "Continue driving and let the emergency vehicle go around you"
+    ],
+    "answer": 2,
+    "explanation": "You must pull over to the right edge of the road as soon as possible and remain stopped until the emergency vehicle passes.",
+    "id": 21
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "On which road type are you required to stop for a school bus that has stopped to load or unload children?",
+    "options": [
+      "All roads at all times",
+      "Only if you are traveling behind the bus",
+      "A two-lane road where vehicles travel in either direction, and a two-lane one-way street",
+      "Only within designated school zones"
+    ],
+    "answer": 2,
+    "explanation": "You must stop on a two-lane road (both directions of travel) and on a two-lane one-way street. You do NOT need to stop on a divided highway with a median or a road with four or more lanes of opposing traffic.",
+    "id": 22
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "How far before turning or changing lanes must you signal?",
+    "options": [
+      "50 feet",
+      "100 feet",
+      "200 feet",
+      "300 feet"
+    ],
+    "answer": 1,
+    "explanation": "You should signal at least 100 feet before you stop, turn, or change lanes so other drivers have time to react.",
+    "id": 23
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "Where should you NEVER make a U-turn?",
+    "options": [
+      "On a straight section of road with clear visibility",
+      "On a curve or near the crest of a hill where your vehicle cannot be seen",
+      "On a wide residential street",
+      "On a one-way street"
+    ],
+    "answer": 1,
+    "explanation": "U-turns should never be made on a curve or near the crest of a hill where your vehicle may not be seen by other drivers.",
+    "id": 24
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "When traveling through a roundabout, which direction do drivers go around the center island?",
+    "options": [
+      "Clockwise",
+      "Counterclockwise",
+      "Either direction depending on exit needed",
+      "Straight through"
+    ],
+    "answer": 1,
+    "explanation": "At a roundabout, drivers make a slight right turn and travel counterclockwise around the circular center island.",
+    "id": 25
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "Which of the following is TRUE about driving in a roundabout?",
+    "options": [
+      "Vehicles approaching the roundabout have the right-of-way",
+      "You may make a left turn to enter a roundabout",
+      "Vehicles already within the roundabout have the right-of-way",
+      "You should stop inside the roundabout if traffic is heavy"
+    ],
+    "answer": 2,
+    "explanation": "Vehicles inside the roundabout have the right of way. Never make a left turn to enter, and never stop inside the roundabout unless it is the only way to avoid a crash.",
+    "id": 26
+  },
+  {
+    "section": "Rules of the Road",
+    "question": "What is the maximum distance a driver may travel in a two-way left-turn lane before making a turn?",
+    "options": [
+      "100 feet",
+      "300 feet",
+      "500 feet",
+      "No limit"
+    ],
+    "answer": 2,
+    "explanation": "A two-way left-turn lane is only for slowing and preparing to turn — a vehicle may not travel in this lane for more than 500 feet.",
+    "id": 27
+  },
+  {
+    "section": "Sharing the Road",
+    "question": "When sharing the road with motorcycles, you should:",
+    "options": [
+      "Share a lane with a motorcycle to give it extra space",
+      "Give motorcycles a full lane width — never share their lane",
+      "Squeeze past motorcycles in narrow lanes to avoid blocking traffic",
+      "Assume motorcycles are traveling slower than they appear"
+    ],
+    "answer": 1,
+    "explanation": "Never share a lane with a motorcycle. The motorcyclist needs the entire lane for safety.",
+    "id": 28
+  },
+  {
+    "section": "Sharing the Road",
+    "question": "If you are driving behind a large truck and cannot see the driver in the truck's rearview mirrors, what does that mean?",
+    "options": [
+      "You are at a safe following distance",
+      "The truck driver cannot see you either",
+      "The truck driver can definitely see you",
+      "The truck's mirrors need adjustment"
+    ],
+    "answer": 1,
+    "explanation": "If you cannot see the truck driver in the mirrors, the driver cannot see you. You are in the truck's blind spot, known as the No-Zone.",
+    "id": 29
+  },
+  {
+    "section": "Sharing the Road",
+    "question": "Approximately how many feet does a fully loaded tractor-trailer traveling at 55 mph need to stop completely?",
+    "options": [
+      "130 feet",
+      "200 feet",
+      "300 feet",
+      "400 feet"
+    ],
+    "answer": 3,
+    "explanation": "A fully loaded tractor-trailer may take almost 400 feet to come to a complete stop from 55 mph — nearly three times longer than a passenger car.",
+    "id": 30
+  },
+  {
+    "section": "Sharing the Road",
+    "question": "When must a driver come to a complete stop for a pedestrian?",
+    "options": [
+      "Only at marked crosswalks",
+      "Only at intersections with traffic lights",
+      "When a pedestrian is crossing guided by a dog or carrying a white cane (or white cane with a red tip)",
+      "Only if the pedestrian is in a school zone"
+    ],
+    "answer": 2,
+    "explanation": "Drivers must always yield the right-of-way to persons who are blind. When a pedestrian is crossing with a guide dog or a white cane, vehicles must come to a complete stop.",
+    "id": 31
+  },
+  {
+    "section": "Sharing the Road",
+    "question": "Even when you have a green light, you must yield the right-of-way to:",
+    "options": [
+      "No one — a green light gives you full right-of-way",
+      "Only pedestrians in a marked crosswalk",
+      "All pedestrians in the intersection",
+      "Only emergency vehicles"
+    ],
+    "answer": 2,
+    "explanation": "Even with a green light, you must yield the right-of-way to all pedestrians in the intersection. Never assume pedestrians see you or will stop for you.",
+    "id": 32
+  },
+  {
+    "section": "Parking",
+    "question": "When parking on a hill, which direction should you turn your front wheels?",
+    "options": [
+      "Always toward the curb regardless of direction",
+      "Always away from the curb",
+      "Sharply toward the side of the road (downhill), so if the vehicle rolls it moves away from traffic",
+      "Straight ahead"
+    ],
+    "answer": 2,
+    "explanation": "When parking on a hill, turn your wheels sharply toward the side of the road. If the vehicle starts to roll downhill, it will roll away from traffic.",
+    "id": 33
+  },
+  {
+    "section": "Parking",
+    "question": "Which of the following is a No-Parking zone?",
+    "options": [
+      "On a one-way street on the right side",
+      "Alongside a curb that is painted yellow",
+      "In a designated parking area on a residential street",
+      "On the right side of a two-way street"
+    ],
+    "answer": 1,
+    "explanation": "You cannot park alongside a curb painted yellow. Other no-parking zones include intersections, crosswalks, sidewalks, driveway entrances, in front of fire hydrants, and on bridges.",
+    "id": 34
+  },
+  {
+    "section": "Highway Driving",
+    "question": "On a two-lane highway, in which lane should you normally drive?",
+    "options": [
+      "The left lane",
+      "The right lane",
+      "Either lane",
+      "The center of the road"
+    ],
+    "answer": 1,
+    "explanation": "When driving on a two-lane highway, drive in the right-hand lane. You may cross the center line for passing only when there are no oncoming vehicles and no solid yellow line.",
+    "id": 35
+  },
+  {
+    "section": "Highway Driving",
+    "question": "On a highway with four or more lanes, when should you use the left lane?",
+    "options": [
+      "Always — it is the fastest lane",
+      "Only when passing slower traffic, letting another driver enter safely, or preparing for a legal left turn",
+      "Whenever traffic is light",
+      "Only during rush hour"
+    ],
+    "answer": 1,
+    "explanation": "On a highway with four or more lanes, always keep to the right unless you are passing slower traffic, letting another driver enter safely, or getting ready to make a legal left turn.",
+    "id": 36
+  },
+  {
+    "section": "Highway Driving",
+    "question": "If you miss your highway exit, what should you do?",
+    "options": [
+      "Stop on the shoulder and back up carefully",
+      "Make a U-turn at the nearest break in the median",
+      "Get off at the next exit and come back to the exit you missed",
+      "Cross the median to reverse direction"
+    ],
+    "answer": 2,
+    "explanation": "If you miss your exit, DO NOT stop, back up, or try to turn around on the highway. Get off at the next exit and come back.",
+    "id": 37
+  },
+  {
+    "section": "Highway Driving",
+    "question": "What is the cellular number to call in an emergency on a Missouri highway?",
+    "options": [
+      "*411",
+      "*55",
+      "*77",
+      "*99"
+    ],
+    "answer": 1,
+    "explanation": "The cellular number to call in an emergency on a Missouri highway is *55 (or 911 if you are in a metropolitan area).",
+    "id": 38
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What does a solid yellow line on YOUR side of the center line mean?",
+    "options": [
+      "You may pass when the road ahead is clear",
+      "Do not pass — you are in a no-passing zone",
+      "Pass with extra caution",
+      "The road curves ahead"
+    ],
+    "answer": 1,
+    "explanation": "A solid yellow line on your side of the center line means you are in a no-passing zone. Do not attempt to pass.",
+    "id": 39
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What color are pavement markings that separate traffic traveling in OPPOSITE directions?",
+    "options": [
+      "White",
+      "Yellow",
+      "Orange",
+      "Red"
+    ],
+    "answer": 1,
+    "explanation": "Yellow pavement markings separate traffic traveling in opposite directions. White markings separate traffic traveling in the same direction.",
+    "id": 40
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What does a flashing RED traffic light mean?",
+    "options": [
+      "Slow down and proceed with caution",
+      "Same as a stop sign — come to a full stop, then proceed when safe",
+      "The signal is broken — proceed carefully through",
+      "Yield to cross traffic without stopping"
+    ],
+    "answer": 1,
+    "explanation": "A flashing red light has the same meaning as a stop sign. You must come to a full stop and then proceed when it is safe.",
+    "id": 41
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What does a flashing YELLOW traffic light mean?",
+    "options": [
+      "Stop immediately",
+      "The light is about to turn red — stop",
+      "Slow down and proceed with caution",
+      "You have the right-of-way"
+    ],
+    "answer": 2,
+    "explanation": "A flashing yellow light tells you to slow down and proceed with caution.",
+    "id": 42
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "When a traffic signal is completely dark and not working, how should you treat the intersection?",
+    "options": [
+      "As a yield intersection",
+      "As a four-way stop",
+      "As an open intersection with no restrictions",
+      "Give right-of-way to the busiest road"
+    ],
+    "answer": 1,
+    "explanation": "Dark or non-working traffic signals must be treated as a four-way stop.",
+    "id": 43
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "May you turn right at a red light in Missouri?",
+    "options": [
+      "Never — you must always wait for green",
+      "Yes, after a full stop, if the way is clear and no 'No Right Turn On Red' sign is posted",
+      "Yes, without stopping, if no traffic is present",
+      "Only at intersections with a dedicated right-turn lane"
+    ],
+    "answer": 1,
+    "explanation": "After making a complete stop, you may turn right on red if the way is clear of pedestrians and traffic — unless a 'No Right Turn On Red' sign is posted.",
+    "id": 44
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What does a GREEN ARROW traffic signal mean?",
+    "options": [
+      "Proceed with caution and yield to pedestrians",
+      "You may drive in the direction the arrow points — the way must be clear of all traffic and pedestrians",
+      "Oncoming traffic is stopped, but still yield to pedestrians in crosswalk",
+      "You may turn but must yield to oncoming traffic"
+    ],
+    "answer": 1,
+    "explanation": "A green arrow means you may drive in the direction the arrow is pointing. You must be in the proper lane and the way must be clear of all traffic and pedestrians.",
+    "id": 45
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What shape is a yield sign?",
+    "options": [
+      "Octagon",
+      "Diamond",
+      "Triangle",
+      "Pentagon"
+    ],
+    "answer": 2,
+    "explanation": "A yield sign is triangular — red and white with red letters. It means slow down and yield the right-of-way to traffic in the intersection you are entering.",
+    "id": 46
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What shape is always used for a stop sign?",
+    "options": [
+      "Diamond",
+      "Pentagon",
+      "Round",
+      "Octagon"
+    ],
+    "answer": 3,
+    "explanation": "A stop sign is always octagonal (eight-sided), red with white letters. When you see one, come to a full stop.",
+    "id": 47
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What does a pennant-shaped sign indicate?",
+    "options": [
+      "School zone ahead",
+      "Railroad crossing",
+      "No passing zone",
+      "Warning of a sharp curve"
+    ],
+    "answer": 2,
+    "explanation": "A pennant-shaped sign indicates a No Passing Zone. You must complete any passing maneuver before entering this zone.",
+    "id": 48
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What shape sign is used exclusively for school zones and school crossings?",
+    "options": [
+      "Diamond",
+      "Round",
+      "Pentagon",
+      "Horizontal rectangle"
+    ],
+    "answer": 2,
+    "explanation": "Pentagon-shaped signs are used exclusively for school zones and school crossings.",
+    "id": 49
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What color are warning signs?",
+    "options": [
+      "White with black letters",
+      "Red",
+      "Yellow with black lettering, usually diamond-shaped",
+      "Orange"
+    ],
+    "answer": 2,
+    "explanation": "Warning signs are yellow with black lettering or symbols and are usually diamond-shaped. They warn of hazards or special conditions ahead.",
+    "id": 50
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What color are construction and work zone signs?",
+    "options": [
+      "Yellow",
+      "White",
+      "Fluorescent orange",
+      "Red"
+    ],
+    "answer": 2,
+    "explanation": "Work zone signs are fluorescent orange, indicating that work is being performed on or alongside the roadway.",
+    "id": 51
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What color are motorist service signs (such as rest areas and hospitals)?",
+    "options": [
+      "Green",
+      "Blue",
+      "Brown",
+      "White"
+    ],
+    "answer": 1,
+    "explanation": "Service signs for motorists (rest areas, hospitals, gas stations, etc.) are blue with white letters or symbols.",
+    "id": 52
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What is the default speed limit in any city, town, or village in Missouri unless otherwise posted?",
+    "options": [
+      "15 mph",
+      "20 mph",
+      "25 mph",
+      "35 mph"
+    ],
+    "answer": 2,
+    "explanation": "The speed limit in any city, town, or village is 25 mph unless a different speed is posted.",
+    "id": 53
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What is the default maximum speed limit on rural interstates and freeways in Missouri?",
+    "options": [
+      "60 mph",
+      "65 mph",
+      "70 mph",
+      "75 mph"
+    ],
+    "answer": 2,
+    "explanation": "The default maximum speed on rural interstates and freeways is 70 mph.",
+    "id": 54
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What is the default speed limit on lettered roads in Missouri?",
+    "options": [
+      "45 mph",
+      "50 mph",
+      "55 mph",
+      "60 mph"
+    ],
+    "answer": 2,
+    "explanation": "The default maximum speed on lettered roads is 55 mph.",
+    "id": 55
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "How far before railroad tracks must you stop when a stop is required?",
+    "options": [
+      "10 to 30 feet",
+      "15 to 50 feet",
+      "25 to 75 feet",
+      "50 to 100 feet"
+    ],
+    "answer": 1,
+    "explanation": "You must stop within 15 to 50 feet before the railroad tracks when required to stop at a crossing.",
+    "id": 56
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What does the crossbuck (X-shaped) sign at a railroad crossing mean?",
+    "options": [
+      "The crossing is closed",
+      "Same meaning as a yield sign — you must yield to trains at all times",
+      "Come to a complete stop regardless of whether a train is coming",
+      "You have the right of way over trains"
+    ],
+    "answer": 1,
+    "explanation": "The crossbuck sign at a railroad crossing has the same meaning as a yield sign. You must yield to trains at all times.",
+    "id": 57
+  },
+  {
+    "section": "Traffic Signs and Signals",
+    "question": "What should you NEVER do when crossing railroad tracks?",
+    "options": [
+      "Look both ways before crossing",
+      "Shift gears while crossing the tracks",
+      "Slow down before the crossing",
+      "Turn off your radio to listen for trains"
+    ],
+    "answer": 1,
+    "explanation": "Never shift gears when crossing railroad tracks — your vehicle might stall on the tracks.",
+    "id": 58
+  },
+  {
+    "section": "Safe Driving",
+    "question": "Where should a shoulder belt always be worn?",
+    "options": [
+      "Under the arm for comfort on long trips",
+      "Behind the back if the belt is uncomfortable",
+      "Across the chest",
+      "Across the lap only"
+    ],
+    "answer": 2,
+    "explanation": "The shoulder belt must always be worn across the chest. Placing it under the arm or behind the back greatly reduces its effectiveness in a crash.",
+    "id": 59
+  },
+  {
+    "section": "Safe Driving",
+    "question": "Under Missouri law, which children must always be secured in a child passenger restraint system, regardless of age?",
+    "options": [
+      "All children under 8 years old",
+      "Children weighing less than 40 pounds, regardless of age",
+      "Children under 6 years old",
+      "Children under 60 pounds"
+    ],
+    "answer": 1,
+    "explanation": "Children weighing less than 40 pounds must be secured in a child passenger restraint system appropriate for the child, regardless of age.",
+    "id": 60
+  },
+  {
+    "section": "Safe Driving",
+    "question": "Using the three-second rule, how do you measure a safe following distance?",
+    "options": [
+      "Stay at least 3 car lengths behind the vehicle ahead",
+      "When the vehicle ahead passes a fixed object, count slowly — if you reach the object before finishing, you are too close",
+      "Keep your speed 3 mph less than the vehicle ahead",
+      "Count 3 seconds between each check of your rearview mirror"
+    ],
+    "answer": 1,
+    "explanation": "Choose a fixed object near the road. As the vehicle ahead passes it, count 'one-thousand-one, one-thousand-two, one-thousand-three.' If you reach the object before finishing, you are following too closely.",
+    "id": 61
+  },
+  {
+    "section": "Safe Driving",
+    "question": "When must you switch from high beams to low beams for an oncoming vehicle?",
+    "options": [
+      "Within 1,000 feet",
+      "Within 500 feet",
+      "Within 200 feet",
+      "As soon as you can see headlights"
+    ],
+    "answer": 1,
+    "explanation": "Use your low beams when you come within 500 feet (about one block) of an oncoming vehicle. Also switch to low beams when following another vehicle within 300 feet.",
+    "id": 62
+  },
+  {
+    "section": "Safe Driving",
+    "question": "When must you use low beams when following another vehicle at night?",
+    "options": [
+      "Within 500 feet",
+      "Within 300 feet",
+      "Within 100 feet",
+      "At all times when following"
+    ],
+    "answer": 1,
+    "explanation": "Use your low beams when following another vehicle within 300 feet. High beams can blind the driver ahead through their rearview mirror.",
+    "id": 63
+  },
+  {
+    "section": "Safe Driving",
+    "question": "When are you required to turn on your headlights in Missouri?",
+    "options": [
+      "Only when it is completely dark",
+      "From 1/2 hour after sunset until 1/2 hour before sunrise",
+      "From one hour after sunset until one hour before sunrise",
+      "Any time visibility is less than 500 feet"
+    ],
+    "answer": 1,
+    "explanation": "Turn your headlights on from 1/2 hour after sunset until 1/2 hour before sunrise.",
+    "id": 64
+  },
+  {
+    "section": "Safe Driving",
+    "question": "Besides nighttime, when else must you turn on your headlights?",
+    "options": [
+      "Only at night — no other requirement",
+      "Whenever weather conditions require you to use your windshield wipers",
+      "Only in heavy rain with zero visibility",
+      "Only in dense fog"
+    ],
+    "answer": 1,
+    "explanation": "You must use your headlights any time weather conditions require the use of your windshield wipers.",
+    "id": 65
+  },
+  {
+    "section": "Safe Driving",
+    "question": "Approximately how far ahead can your headlights let you see at night?",
+    "options": [
+      "About 500 feet",
+      "About 350 feet",
+      "About 200 feet",
+      "About 600 feet"
+    ],
+    "answer": 1,
+    "explanation": "Your headlights only let you see about 350 feet ahead. Make sure you are driving slow enough to stop or turn safely within that distance.",
+    "id": 66
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "What should you do if your car begins to hydroplane on wet pavement?",
+    "options": [
+      "Steer sharply and hit the brakes hard",
+      "Take your foot off the accelerator and slow down — do NOT hit the brakes",
+      "Accelerate to regain traction",
+      "Turn on cruise control to maintain a steady speed"
+    ],
+    "answer": 1,
+    "explanation": "If you think your tires are hydroplaning, take your foot off the accelerator and slow down. Do not hit the brakes, as this may cause your vehicle to skid.",
+    "id": 67
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "At what speed can hydroplaning begin to occur on wet pavement?",
+    "options": [
+      "Over 25 mph",
+      "Over 35 mph",
+      "Over 45 mph",
+      "Over 55 mph"
+    ],
+    "answer": 1,
+    "explanation": "Hydroplaning can happen at any speed over 35 mph. In a severe rainstorm, tires can lose all contact with the road at 55 mph.",
+    "id": 68
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "If your vehicle has ABS (Anti-Lock Braking System) and you must brake hard in an emergency, you should:",
+    "options": [
+      "Pump the brakes rapidly to prevent wheel lock",
+      "Apply firm, continuous pressure and keep your foot on the brake — do NOT pump",
+      "Apply pressure in short, rapid bursts",
+      "Steer without braking and let ABS handle everything"
+    ],
+    "answer": 1,
+    "explanation": "With ABS, apply firm and continuous pressure on the brake pedal. Do NOT pump the brakes — pumping defeats the purpose of the ABS system.",
+    "id": 69
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "If your vehicle begins to skid, what is the correct response?",
+    "options": [
+      "Hit the brakes hard and steer straight ahead",
+      "Take your foot off the accelerator and steer in the direction the rear wheels are sliding — do NOT hit the brakes",
+      "Steer sharply in the opposite direction of the skid",
+      "Press the accelerator to power out of the skid"
+    ],
+    "answer": 1,
+    "explanation": "Handle a skid by taking your foot off the accelerator and gently steering in the direction your rear wheels are sliding. Hitting the brakes or jerking the wheel will make the skid worse.",
+    "id": 70
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "If you experience a tire blowout while driving, what should you do?",
+    "options": [
+      "Hit the brakes immediately and steer to the right",
+      "Hold the steering wheel tightly, take your foot off the accelerator, let the vehicle slow down, then apply brakes gently when almost stopped",
+      "Steer sharply to the right and apply full brake pressure",
+      "Accelerate briefly to stabilize the vehicle, then brake hard"
+    ],
+    "answer": 1,
+    "explanation": "With a tire blowout, hold the wheel tightly, take your foot off the accelerator, let the vehicle slow on its own, and only apply brakes gently when the vehicle is almost stopped.",
+    "id": 71
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "When driving in fog, which headlight setting should you use?",
+    "options": [
+      "High beams for maximum visibility",
+      "Low beams — high beams reflect off the fog and reduce visibility",
+      "Hazard flashers only",
+      "No headlights — they reflect off fog back at you"
+    ],
+    "answer": 1,
+    "explanation": "In fog, use low beams. High beams reflect off the fog back at you, making visibility worse.",
+    "id": 72
+  },
+  {
+    "section": "Special Driving Conditions",
+    "question": "What is the recommended safe following distance when driving on snow or ice?",
+    "options": [
+      "3-4 seconds",
+      "5-6 seconds",
+      "8-10 seconds",
+      "12-15 seconds"
+    ],
+    "answer": 2,
+    "explanation": "On snow or ice, stopping takes much longer, so you should leave a safe following distance of about 8 to 10 seconds between your vehicle and the vehicle ahead.",
+    "id": 73
+  },
+  {
+    "section": "Alcohol and Drugs",
+    "question": "What is the legal Blood Alcohol Content (BAC) limit for adult drivers in Missouri?",
+    "options": [
+      ".04%",
+      ".06%",
+      ".08%",
+      ".10%"
+    ],
+    "answer": 2,
+    "explanation": "In Missouri, it is illegal to drive with a BAC of .08% or more for adult drivers. Commercial vehicle drivers have a limit of .04%, and drivers under 21 have a limit of .02%.",
+    "id": 74
+  },
+  {
+    "section": "Alcohol and Drugs",
+    "question": "What is the BAC limit for drivers under 21 years of age in Missouri?",
+    "options": [
+      ".00% — zero tolerance",
+      ".02%",
+      ".04%",
+      ".08%"
+    ],
+    "answer": 1,
+    "explanation": "It is illegal for drivers under 21 to drive with a BAC of .02% or more.",
+    "id": 75
+  },
+  {
+    "section": "Alcohol and Drugs",
+    "question": "What is the BAC limit for commercial vehicle drivers in Missouri?",
+    "options": [
+      ".02%",
+      ".04%",
+      ".06%",
+      ".08%"
+    ],
+    "answer": 1,
+    "explanation": "Commercial vehicle drivers have a lower BAC limit of .04% because of the greater responsibility involved in operating large commercial vehicles.",
+    "id": 76
+  },
+  {
+    "section": "Alcohol and Drugs",
+    "question": "If you refuse to take a chemical BAC test when stopped by a police officer, what is the consequence?",
+    "options": [
+      "You cannot be charged with DWI",
+      "Your driver license will be taken away for one year",
+      "You receive a warning only",
+      "Nothing — you have the right to refuse without penalty"
+    ],
+    "answer": 1,
+    "explanation": "If you refuse to submit to a chemical test to determine your BAC, your driver license will be taken away for one year.",
+    "id": 77
+  },
+  {
+    "section": "Alcohol and Drugs",
+    "question": "Under Missouri's Abuse and Lose Law, what happens to a driver under 21 who commits any intoxication-related traffic offense?",
+    "options": [
+      "A fine of $500",
+      "Driver license taken away for 90 days",
+      "Mandatory 30-day jail sentence",
+      "6-month probation"
+    ],
+    "answer": 1,
+    "explanation": "Under the Abuse and Lose Law, if you are younger than 21, your driver license may be taken away for 90 days for any intoxication-related traffic offense.",
+    "id": 78
+  },
+  {
+    "section": "Alcohol and Drugs",
+    "question": "If you injure or kill someone while driving drunk or on drugs in Missouri, you may face:",
+    "options": [
+      "Only a fine, no jail time for a first offense",
+      "Two to seven years in jail, a $5,000 fine, and loss of your license for five years",
+      "A 90-day license suspension and mandatory counseling",
+      "Community service and a one-year probation"
+    ],
+    "answer": 1,
+    "explanation": "If you injure or kill someone while driving under the influence, you may spend two to seven years in jail, pay a $5,000 fine, and lose your driver license for five years.",
+    "id": 79
+  },
+  {
+    "section": "Point System",
+    "question": "How many points are added to your driving record for a speeding conviction in Missouri?",
+    "options": [
+      "2 points",
+      "3 points",
+      "4 points",
+      "5 points"
+    ],
+    "answer": 1,
+    "explanation": "A speeding conviction adds 3 points to your driving record. Careless and Imprudent Driving adds 4 points.",
+    "id": 80
+  },
+  {
+    "section": "Point System",
+    "question": "How many points accumulated in 18 months will result in a license SUSPENSION?",
+    "options": [
+      "4 points",
+      "6 points",
+      "8 points",
+      "12 points"
+    ],
+    "answer": 2,
+    "explanation": "If you accumulate 8 or more points in 18 months, your driving privilege will be suspended. Accumulating 4 points in 12 months triggers only a warning advisory.",
+    "id": 81
+  },
+  {
+    "section": "Point System",
+    "question": "How many points in 12 months will result in license REVOCATION for one year?",
+    "options": [
+      "8 points",
+      "10 points",
+      "12 points",
+      "15 points"
+    ],
+    "answer": 2,
+    "explanation": "Your driving privilege will be revoked for one year if you accumulate 12 or more points in 12 months (or 18 in 24 months, or 24 in 36 months).",
+    "id": 82
+  },
+  {
+    "section": "Point System",
+    "question": "If you accumulate no new points, after how many years of clean driving are your points reduced to zero?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "5 years"
+    ],
+    "answer": 2,
+    "explanation": "After 1 year: points reduced by 1/3. After 2 years: by 1/2. After 3 years: points reduced to zero.",
+    "id": 83
+  },
+  {
+    "section": "Mandatory Insurance",
+    "question": "What is the minimum liability insurance required per PERSON for bodily injury in Missouri?",
+    "options": [
+      "$10,000",
+      "$25,000",
+      "$50,000",
+      "$100,000"
+    ],
+    "answer": 1,
+    "explanation": "Missouri requires minimum liability coverage of $25,000 per person for bodily injury, $50,000 per crash for bodily injury, and $25,000 per crash for property damage.",
+    "id": 84
+  },
+  {
+    "section": "Mandatory Insurance",
+    "question": "What is the minimum liability coverage required per CRASH for bodily injury in Missouri?",
+    "options": [
+      "$25,000",
+      "$50,000",
+      "$75,000",
+      "$100,000"
+    ],
+    "answer": 1,
+    "explanation": "Missouri requires a minimum of $50,000 per crash for bodily injury liability coverage.",
+    "id": 85
+  },
+  {
+    "section": "Mandatory Insurance",
+    "question": "What is the minimum liability coverage for PROPERTY DAMAGE per crash in Missouri?",
+    "options": [
+      "$10,000",
+      "$15,000",
+      "$25,000",
+      "$50,000"
+    ],
+    "answer": 2,
+    "explanation": "Missouri requires a minimum of $25,000 per crash for property damage liability insurance.",
+    "id": 86
+  },
+  {
+    "section": "Mandatory Insurance",
+    "question": "What is the most common way to file proof of insurance after a DWI conviction in Missouri?",
+    "options": [
+      "Show your insurance card at the DMV",
+      "File an SR-22 form through your insurance company",
+      "Pay a $75,000 cash deposit with the State Treasurer",
+      "Provide a copy of your policy to the Driver License Bureau"
+    ],
+    "answer": 1,
+    "explanation": "The most common method of filing proof of insurance is an SR-22 insurance filing, arranged through your insurance company or agent.",
+    "id": 87
+  },
+  {
+    "section": "Mandatory Insurance",
+    "question": "Within how many days must you file a Motor Vehicle Accident Report in Missouri?",
+    "options": [
+      "10 days",
+      "15 days",
+      "30 days",
+      "60 days"
+    ],
+    "answer": 2,
+    "explanation": "State law requires the accident report to be filed within 30 days of the accident.",
+    "id": 88
+  },
+  {
+    "section": "Mandatory Insurance",
+    "question": "You are required to file an accident report in Missouri if the accident occurred in the state within one year AND:",
+    "options": [
+      "You believe you were at fault",
+      "Someone involved had no insurance AND property damage exceeded $500 or there was personal injury or death",
+      "Any vehicle sustained any damage, no matter how small",
+      "A police officer was present"
+    ],
+    "answer": 1,
+    "explanation": "You must file a report if someone had no liability insurance AND there was property damage over $500, personal injury, or death.",
+    "id": 89
+  },
+  {
+    "section": "Distracted Driving",
+    "question": "Which of the following is PROHIBITED while driving in Missouri?",
+    "options": [
+      "Using GPS navigation on your phone",
+      "Listening to music through a Bluetooth speaker",
+      "Physically holding or supporting a cellphone with any part of your body",
+      "Using hands-free voice calling through a built-in car speaker"
+    ],
+    "answer": 2,
+    "explanation": "Missouri law prohibits physically holding or supporting a cellphone while the vehicle is in motion. Hands-free use is permitted.",
+    "id": 90
+  },
+  {
+    "section": "Distracted Driving",
+    "question": "Which of the following IS permitted while driving in Missouri?",
+    "options": [
+      "Reading a text message stopped at a red light",
+      "Holding your phone to make a call",
+      "Using hands-free voice calling through Bluetooth or a built-in speaker",
+      "Watching a video at a red light"
+    ],
+    "answer": 2,
+    "explanation": "Drivers may place or receive calls using voice-operated or hands-free functions, including built-in phone speakers, in-car Bluetooth, or earbuds/headsets.",
+    "id": 91
+  },
+  {
+    "section": "Distracted Driving",
+    "question": "It is against the law in Missouri for any driver to do which of the following while operating a vehicle?",
+    "options": [
+      "Use GPS navigation on a mounted phone",
+      "Read, write, or send a text or electronic message",
+      "Use a hands-free headset for calls",
+      "Listen to music through a phone connected to the car stereo"
+    ],
+    "answer": 1,
+    "explanation": "It is against the law for any person to read, write, or send a text message or electronic message while operating a vehicle.",
+    "id": 92
+  },
+  {
+    "section": "Vehicle Equipment",
+    "question": "How far must your vehicle's taillights and reflectors be visible to other drivers?",
+    "options": [
+      "200 feet",
+      "300 feet",
+      "500 feet",
+      "1,000 feet"
+    ],
+    "answer": 2,
+    "explanation": "Your vehicle must have at least two functioning red taillights and reflectors that other drivers can see from 500 feet.",
+    "id": 93
+  },
+  {
+    "section": "Vehicle Equipment",
+    "question": "During what period are studded snow tires legal to use in Missouri?",
+    "options": [
+      "Year-round if conditions warrant",
+      "October 1 through March 31",
+      "November 1 through April 1",
+      "December 1 through February 28"
+    ],
+    "answer": 2,
+    "explanation": "Studded snow tires may only be used from November 1 to April 1 in Missouri.",
+    "id": 94
+  },
+  {
+    "section": "Safe Driving",
+    "question": "What is the FIRST thing you should do if you are involved in a traffic crash?",
+    "options": [
+      "Call your insurance company immediately",
+      "Leave the scene to find a phone",
+      "Stop — move your vehicle off the road if possible to prevent further crashes",
+      "Wait for police to arrive before doing anything"
+    ],
+    "answer": 2,
+    "explanation": "Stop immediately. Move your vehicle off the road if possible, especially if staying may cause other crashes. Leaving the scene of a traffic crash is a crime.",
+    "id": 95
+  }
+]

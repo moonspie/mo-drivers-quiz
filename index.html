@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MO Driver's License Practice Quiz</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f0f4f8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a3a5c;
+      font-size: 1.4rem;
+      margin: 20px 0 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+
+    /* Home screen */
+    .home-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .home-card h2 { color: #1a3a5c; margin-bottom: 8px; font-size: 1.1rem; }
+    .home-card p { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; line-height: 1.5; }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: #2563eb; color: white; }
+    .btn-secondary { background: #e2e8f0; color: #1a3a5c; }
+    .btn-primary:hover { opacity: 0.9; }
+
+    /* Progress bar */
+    .progress-wrap {
+      background: #e2e8f0;
+      border-radius: 99px;
+      height: 6px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      background: #2563eb;
+      border-radius: 99px;
+      transition: width 0.3s;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+
+    /* Question card */
+    .question-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      margin-bottom: 16px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      color: #1e293b;
+      line-height: 1.5;
+      font-weight: 500;
+    }
+
+    /* Options */
+    .options { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+
+    .option-btn {
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 0.95rem;
+      color: #334155;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+      line-height: 1.4;
+    }
+    .option-btn:hover:not(:disabled) { border-color: #93c5fd; background: #eff6ff; }
+    .option-btn.correct { border-color: #22c55e; background: #dcfce7; color: #166534; font-weight: 600; }
+    .option-btn.wrong { border-color: #ef4444; background: #fee2e2; color: #991b1b; }
+    .option-btn:disabled { cursor: default; }
+
+    /* Explanation */
+    .explanation {
+      margin-top: 16px;
+      padding: 12px 16px;
+      background: #f0fdf4;
+      border-left: 4px solid #22c55e;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.88rem;
+      color: #166534;
+      line-height: 1.5;
+    }
+    .explanation.wrong-exp {
+      background: #fff7ed;
+      border-color: #f97316;
+      color: #9a3412;
+    }
+
+    .next-btn-wrap { text-align: right; }
+
+    /* Results screen */
+    .results-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .score-circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 2rem;
+      font-weight: 800;
+    }
+    .score-circle.pass { background: #dcfce7; color: #166534; }
+    .score-circle.fail { background: #fee2e2; color: #991b1b; }
+    .score-circle span { font-size: 0.75rem; font-weight: 600; display: block; }
+
+    .result-label {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .result-label.pass { color: #16a34a; }
+    .result-label.fail { color: #dc2626; }
+
+    .result-sub { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+
+    .wrong-list { text-align: left; margin-top: 16px; }
+    .wrong-list h3 { color: #1e293b; font-size: 0.95rem; margin-bottom: 12px; }
+    .wrong-item {
+      background: #fef2f2;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+      color: #334155;
+    }
+    .wrong-item .wi-q { font-weight: 600; margin-bottom: 4px; }
+    .wrong-item .wi-a { color: #16a34a; }
+
+    /* Practice mode */
+    .practice-nav {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .section-filter {
+      padding: 6px 12px;
+      border: 2px solid #e2e8f0;
+      border-radius: 99px;
+      background: white;
+      font-size: 0.8rem;
+      cursor: pointer;
+      color: #334155;
+    }
+    .section-filter.active { border-color: #2563eb; background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+
+    .practice-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      margin-bottom: 12px;
+    }
+    .practice-card.revealed .option-btn.correct { border-color: #22c55e; background: #dcfce7; color: #166534; }
+
+    .reveal-btn {
+      margin-top: 12px;
+      padding: 8px 16px;
+      border: 2px solid #2563eb;
+      border-radius: 8px;
+      background: white;
+      color: #2563eb;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .reveal-btn:hover { background: #eff6ff; }
+
+    .hidden { display: none; }
+
+    /* Loading */
+    .loading { text-align: center; padding: 40px; color: #64748b; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Missouri Driver's License</h1>
+  <p class="subtitle">Practice Quiz</p>
+
+  <!-- Home -->
+  <div id="screen-home">
+    <div class="home-card">
+      <h2>Ready to practice?</h2>
+      <p>The real test has 25 questions. You need 80% (20 correct) to pass.<br>Aim for 90%+ before going to the test center.</p>
+      <button class="btn btn-primary" onclick="startExam()">Mock Exam (25 questions)</button>
+      <button class="btn btn-secondary" onclick="startPractice()">Practice by Section</button>
+    </div>
+    <p style="text-align:center;color:#94a3b8;font-size:0.75rem;margin-top:16px;" id="question-count-label"></p>
+  </div>
+
+  <!-- Exam mode -->
+  <div id="screen-exam" class="hidden">
+    <div class="progress-label">
+      <span id="exam-progress-text">Question 1 of 25</span>
+      <span id="exam-score-live">Score: 0</span>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-bar" id="exam-progress-bar" style="width:0%"></div>
+    </div>
+
+    <div class="question-card">
+      <div class="section-tag" id="exam-section"></div>
+      <div class="question-text" id="exam-question"></div>
+      <div class="options" id="exam-options"></div>
+      <div class="explanation hidden" id="exam-explanation"></div>
+    </div>
+
+    <div class="next-btn-wrap">
+      <button class="btn btn-primary hidden" id="exam-next-btn" onclick="nextExamQuestion()" style="width:auto;padding:12px 28px;">Next &rarr;</button>
+    </div>
+  </div>
+
+  <!-- Results -->
+  <div id="screen-results" class="hidden">
+    <div class="results-card">
+      <div class="score-circle" id="score-circle">
+        <span id="score-num">0/25</span>
+        <span id="score-pct">0%</span>
+      </div>
+      <div class="result-label" id="result-label"></div>
+      <div class="result-sub" id="result-sub"></div>
+      <button class="btn btn-primary" onclick="startExam()">Try Again</button>
+      <button class="btn btn-secondary" onclick="showHome()">Home</button>
+      <div class="wrong-list hidden" id="wrong-list">
+        <h3>Review missed questions:</h3>
+        <div id="wrong-items"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Practice mode -->
+  <div id="screen-practice" class="hidden">
+    <button class="btn btn-secondary" onclick="showHome()" style="width:auto;padding:8px 16px;margin-bottom:16px;display:inline-block;">&larr; Home</button>
+    <div class="practice-nav" id="section-filters"></div>
+    <div id="practice-questions"></div>
+  </div>
+</div>
+
+<script>
+let allQuestions = [];
+let examQuestions = [];
+let examIndex = 0;
+let examScore = 0;
+let examWrong = [];
+let answered = false;
+
+async function loadQuestions() {
+  try {
+    const resp = await fetch('questions.json');
+    allQuestions = await resp.json();
+    document.getElementById('question-count-label').textContent =
+      `${allQuestions.length} questions in the bank`;
+  } catch {
+    document.getElementById('question-count-label').textContent =
+      'Could not load questions.json — run generate_questions.py first.';
+  }
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function showScreen(id) {
+  ['home', 'exam', 'results', 'practice'].forEach(s =>
+    document.getElementById('screen-' + s).classList.toggle('hidden', s !== id)
+  );
+}
+
+function showHome() { showScreen('home'); }
+
+// ---- EXAM MODE ----
+
+function startExam() {
+  if (allQuestions.length === 0) { alert('No questions loaded yet.'); return; }
+  examQuestions = shuffle(allQuestions).slice(0, 25);
+  examIndex = 0;
+  examScore = 0;
+  examWrong = [];
+  showScreen('exam');
+  renderExamQuestion();
+}
+
+function renderExamQuestion() {
+  answered = false;
+  const q = examQuestions[examIndex];
+  const total = examQuestions.length;
+
+  document.getElementById('exam-section').textContent = q.section || '';
+  document.getElementById('exam-question').textContent = q.question;
+  document.getElementById('exam-progress-text').textContent =
+    `Question ${examIndex + 1} of ${total}`;
+  document.getElementById('exam-score-live').textContent = `Score: ${examScore}`;
+  document.getElementById('exam-progress-bar').style.width =
+    `${(examIndex / total) * 100}%`;
+
+  const optDiv = document.getElementById('exam-options');
+  optDiv.innerHTML = '';
+  q.options.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'option-btn';
+    btn.textContent = opt;
+    btn.onclick = () => selectExamAnswer(i, q);
+    optDiv.appendChild(btn);
+  });
+
+  document.getElementById('exam-explanation').classList.add('hidden');
+  document.getElementById('exam-explanation').textContent = '';
+  document.getElementById('exam-next-btn').classList.add('hidden');
+}
+
+function selectExamAnswer(chosen, q) {
+  if (answered) return;
+  answered = true;
+
+  const btns = document.querySelectorAll('#exam-options .option-btn');
+  btns.forEach(b => b.disabled = true);
+  btns[q.answer].classList.add('correct');
+
+  const expDiv = document.getElementById('exam-explanation');
+  if (chosen === q.answer) {
+    examScore++;
+  } else {
+    btns[chosen].classList.add('wrong');
+    examWrong.push({ q, chosen });
+    expDiv.classList.add('wrong-exp');
+  }
+
+  expDiv.textContent = q.explanation || '';
+  expDiv.classList.remove('hidden');
+  document.getElementById('exam-next-btn').classList.remove('hidden');
+  document.getElementById('exam-score-live').textContent = `Score: ${examScore}`;
+}
+
+function nextExamQuestion() {
+  examIndex++;
+  if (examIndex >= examQuestions.length) {
+    showResults();
+  } else {
+    renderExamQuestion();
+  }
+}
+
+function showResults() {
+  const total = examQuestions.length;
+  const pct = Math.round((examScore / total) * 100);
+  const pass = pct >= 80;
+
+  const circle = document.getElementById('score-circle');
+  circle.className = 'score-circle ' + (pass ? 'pass' : 'fail');
+  document.getElementById('score-num').textContent = `${examScore}/${total}`;
+  document.getElementById('score-pct').textContent = `${pct}%`;
+
+  const label = document.getElementById('result-label');
+  label.className = 'result-label ' + (pass ? 'pass' : 'fail');
+  label.textContent = pass ? 'PASSED!' : 'Not Yet';
+
+  document.getElementById('result-sub').textContent = pass
+    ? 'Great job! You\'re ready for the real test.'
+    : `You need 80% (${Math.ceil(total * 0.8)}/${total}) to pass. Keep practicing!`;
+
+  const wrongList = document.getElementById('wrong-list');
+  const wrongItems = document.getElementById('wrong-items');
+  wrongItems.innerHTML = '';
+
+  if (examWrong.length > 0) {
+    wrongList.classList.remove('hidden');
+    examWrong.forEach(({ q, chosen }) => {
+      const div = document.createElement('div');
+      div.className = 'wrong-item';
+      div.innerHTML = `
+        <div class="wi-q">${q.question}</div>
+        <div style="color:#dc2626;margin-bottom:2px;">Your answer: ${q.options[chosen]}</div>
+        <div class="wi-a">Correct: ${q.options[q.answer]}</div>
+        <div style="color:#64748b;font-size:0.8rem;margin-top:4px;">${q.explanation || ''}</div>
+      `;
+      wrongItems.appendChild(div);
+    });
+  } else {
+    wrongList.classList.add('hidden');
+  }
+
+  showScreen('results');
+}
+
+// ---- PRACTICE MODE ----
+
+function startPractice() {
+  if (allQuestions.length === 0) { alert('No questions loaded yet.'); return; }
+  showScreen('practice');
+  renderPractice('All');
+}
+
+function renderPractice(activeSection) {
+  const sections = ['All', ...new Set(allQuestions.map(q => q.section).filter(Boolean))];
+  const filterDiv = document.getElementById('section-filters');
+  filterDiv.innerHTML = '';
+  sections.forEach(s => {
+    const btn = document.createElement('button');
+    btn.className = 'section-filter' + (s === activeSection ? ' active' : '');
+    btn.textContent = s;
+    btn.onclick = () => renderPractice(s);
+    filterDiv.appendChild(btn);
+  });
+
+  const filtered = activeSection === 'All'
+    ? allQuestions
+    : allQuestions.filter(q => q.section === activeSection);
+
+  const container = document.getElementById('practice-questions');
+  container.innerHTML = '';
+
+  filtered.forEach(q => {
+    const card = document.createElement('div');
+    card.className = 'practice-card';
+
+    const optsHtml = q.options.map((opt, i) =>
+      `<button class="option-btn" data-idx="${i}" disabled>${opt}</button>`
+    ).join('');
+
+    card.innerHTML = `
+      <div class="section-tag">${q.section || ''}</div>
+      <div class="question-text">${q.question}</div>
+      <div class="options">${optsHtml}</div>
+      <button class="reveal-btn">Show Answer</button>
+      <div class="explanation hidden">${q.explanation || ''}</div>
+    `;
+
+    card.querySelector('.reveal-btn').addEventListener('click', () => {
+      card.classList.add('revealed');
+      card.querySelectorAll('.option-btn')[q.answer].classList.add('correct');
+      card.querySelector('.explanation').classList.remove('hidden');
+      card.querySelector('.reveal-btn').style.display = 'none';
+    });
+
+    container.appendChild(card);
+  });
+}
+
+loadQuestions();
+</script>
+</body>
+</html>
